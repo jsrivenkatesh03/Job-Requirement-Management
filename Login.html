@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login-Page</title>
+   <link rel="stylesheet" href="Login.css">
+<!-- <link rel="stylesheet" href="./Login.js"> -->
+<script src="./Login.js" defer></script>
+</head>
+<body>
+    
+    <div class="Login-page" >
+        <h1>Job Requirements</h1>
+        <label for="Admin-Email">Admin / User : </label>
+         <input type="email" id="Admin" placeholder="Email">
+        <label for="Admin-Password">Password  : </label>
+        <input type="password" id="Password" placeholder="Password">
+   
+<select class="option" id="role" required>
+    <option value=""><h2>Select the Role</h2></option>
+    <option value="Admin"><h3>Admin</h3></option>
+    <option value="User">User</option>
+</select>
+ <button  type="button" onclick="Login()">Login</button>
+    
+ </div>
+
+</body>
+</html>

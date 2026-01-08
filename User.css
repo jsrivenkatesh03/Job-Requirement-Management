@@ -1,0 +1,70 @@
+        *{
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+    }
+    body{
+        background-color:  white;
+    }
+    h1{
+        padding: 40px;
+        margin-left: 20px;
+    }
+    .table {
+        width: 90%;
+        margin:0;
+        font-size: 20px;
+        align-items: center;
+        margin-left:60px; 
+        background-color:  white;
+        border : 1px solid rgba(226, 229, 236);
+        border-collapse: collapse;
+    }
+    th,td{        
+        padding: 20px;
+        font-weight: 500;
+        text-align: center;
+        border-left: none;
+        border-right: none;
+        border-top: none;
+        border-bottom: 1px solid rgba(226, 229, 236);
+    }
+    th{
+        border-top: 1px solid  rgba(226, 229, 236);
+        background-color:  rgba(226, 229, 236);
+    }
+    .red button{
+        height: 40px;
+        width: 80px;
+        background-color: red;
+        border-radius: 10px;
+        color: white;
+        box-shadow: 0px 1px  0px 0px red;
+    }
+    .green button{
+        height:40px;
+        width: 80px;
+        background-color: green;
+        border-radius: 10px;
+        color: white;
+        box-shadow: 0px 1px  0px 0px green;
+    }
+    .blue button{
+        height:40px;
+        width: 80px;
+       background-color: blue;
+        color: white;
+        border-radius: 10px;
+    }
+    .closed button{
+        height:40px;
+        width: 80px;
+        border: 2px solid black;
+        border-radius: 10px;
+
+    }
+    .closed button:hover{
+        background-color: black;
+        color: white;
+        /* transform: unset; */
+    }

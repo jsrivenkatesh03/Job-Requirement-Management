@@ -1,0 +1,46 @@
+2026-01-04 03:20:22,618 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2026-01-04 03:24:51,476 [Worker-26: Creating project "Admin-User_Project"] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: org.jsp_Admin-User:Admin-User_Project:0.0.1-SNAPSHOT @ E:\project\spring-framework\Admin-User_Project\pom.xml.
+2026-01-04 03:24:55,764 [Worker-26: Creating project "Admin-User_Project"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Admin-User_Project/src/main/java
+2026-01-04 03:24:55,770 [Worker-26: Creating project "Admin-User_Project"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Admin-User_Project/src/main/resources
+2026-01-04 03:24:55,772 [Worker-26: Creating project "Admin-User_Project"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Admin-User_Project/src/test/java
+2026-01-04 03:24:55,774 [Worker-26: Creating project "Admin-User_Project"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Admin-User_Project/src/test/resources
+2026-01-04 03:24:57,502 [Worker-31: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-04 03:24:57,514 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-04 03:24:57,523 [Worker-31: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-04 03:24:57,525 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2026-01-06 22:55:38,090 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2026-01-06 23:21:01,992 [Worker-37: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: org.jsp_Admin-User:Admin-User_Project:0.0.1-SNAPSHOT @ E:\project\spring-framework\Admin-User_Project\pom.xml.
+2026-01-06 23:21:02,991 [Worker-37: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-06 23:21:03,000 [Worker-37: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-06 23:21:03,008 [Worker-37: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-06 23:21:03,009 [Worker-37: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2026-01-06 23:21:06,722 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-06 23:21:06,724 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-06 23:21:06,728 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-06 23:21:06,731 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2026-01-06 23:24:01,110 [Worker-40: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-06 23:24:01,111 [Worker-40: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-06 23:24:01,118 [Worker-40: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-06 23:24:01,120 [Worker-40: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2026-01-06 23:24:20,022 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-06 23:24:20,025 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-06 23:24:20,029 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-06 23:24:20,032 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2026-01-06 23:24:27,231 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-06 23:24:27,238 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-06 23:24:27,243 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-06 23:24:27,246 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2026-01-06 23:26:32,236 [Worker-40: Creating project "Admin_User_project"] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: orj.jsp.spring:Admin_User_project:0.0.1-SNAPSHOT @ E:\project\spring-framework\Admin_User_project\pom.xml.
+2026-01-06 23:26:33,147 [Worker-40: Creating project "Admin_User_project"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Admin_User_project/src/main/java
+2026-01-06 23:26:33,152 [Worker-40: Creating project "Admin_User_project"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Admin_User_project/src/main/resources
+2026-01-06 23:26:33,154 [Worker-40: Creating project "Admin_User_project"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Admin_User_project/src/test/java
+2026-01-06 23:26:33,156 [Worker-40: Creating project "Admin_User_project"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Admin_User_project/src/test/resources
+2026-01-06 23:26:33,684 [Worker-43: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-06 23:26:33,687 [Worker-43: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-06 23:26:33,696 [Worker-43: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-06 23:26:33,699 [Worker-43: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2026-01-07 00:51:13,044 [Worker-62: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: orj.jsp.spring:Admin_User_project:0.0.1-SNAPSHOT @ E:\project\spring-framework\Admin_User_project\pom.xml.
+2026-01-07 00:51:13,336 [Worker-62: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-07 00:51:13,342 [Worker-62: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-07 00:51:13,349 [Worker-62: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-01-07 00:51:13,350 [Worker-62: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes

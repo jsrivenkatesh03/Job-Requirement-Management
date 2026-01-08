@@ -1,0 +1,66 @@
+ *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+           
+        }
+        body{
+            height: 100vh;
+            width: 100vw;
+             display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url(https://img.freepik.com/free-photo/blue-workplace-with-laptop-coffee-cup-top-view-flat-lay_501050-588.jpg?semt=ais_hybrid&w=740&q=80);
+            background-repeat:no-repeat ;
+            background-size: cover;
+            
+           
+        }
+        .Login-page{
+            
+            height: auto;
+            width: 350px;
+            display: flex;
+            flex-direction: column;
+           margin-bottom: 140px;
+           justify-content: center;
+            align-items: center;
+            gap: 10px;
+            border: 2px solid black;
+            border-bottom-left-radius: 40px;
+            background-color: skyblue;
+            padding: 20px;/*inside gap */
+            box-shadow: 15px 5px 15px rgb(58, 55, 24);
+            /* align-items: center; */
+            /* border-radius: 30% 70% 98% 2% / 30% 90% 10% 70% ; */
+            border-radius: 19% 81% 16% 84% / 100% 0% 100% 0% ;
+           
+           
+        }
+        input {
+            border-radius: 10px;
+            padding: 5px;
+            font-size: 14px;
+            width: 200px;
+        }
+        button{
+            border-radius: 5px;
+            color: blue;
+            font-size: 14px;
+            padding: 3px;
+            width: 60px;
+            box-shadow: inset 20px 20px 20px rgba(35, 29, 29, 0.2);
+           
+            
+        }
+        button:hover{
+            background-color: lightblue;
+            cursor: pointer;
+        }
+        .option{
+            border-radius: 10px;
+            padding: 5px;
+            width: 80px;
+            background-color: cornflowerblue;
+         
+        }
